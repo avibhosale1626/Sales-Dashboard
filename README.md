@@ -1,5 +1,6 @@
 🛍️ Retail Sales Performance Dashboard (Power BI)
 
+![image alt](https://github.com/avibhosale1626/Sales-Dashboard/blob/2b6c836cee5d0f5050bbf4ceb1e5d5e87bd90065/Screenshot%202026-12-09%20124819.png)
 
 
 📌 Project Description
